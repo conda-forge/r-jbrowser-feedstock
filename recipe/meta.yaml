@@ -3,7 +3,7 @@
 
 package:
   name: r-jbrowser
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 74efe7677d74ca556150be318cc1fe7ac42d27c1374e2d2bc9a6b43aeea720ed
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
